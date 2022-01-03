@@ -30,7 +30,7 @@ Wykres błędu w kolejnych epokach został przedstawiony poniżej.
 
 ![wykres błedu](https://media.discordapp.net/attachments/899315140661481532/927607033430155374/Figure_1.png)
 
-Wynik był dla nas pewnym zaskoczeniem, dlatego by sprawdzić poprawność implementacji sieci przeprowadziliśmy również test dla danych *iris* zawartych w bibliotece sklearn. W tym przypadku uzyskaliśmy skuteczność na poziomie ~83% i średni błąd na poziomie ~0.068 
+Wynik był dla nas pewnym zaskoczeniem, dlatego by sprawdzić poprawność implementacji sieci przeprowadziliśmy również test dla danych *iris*. W tym przypadku uzyskaliśmy skuteczność na poziomie ~83% i średni błąd na poziomie ~0.068 
 
 Wykres błędu w kolejnych epokach został przedstawiony poniżej.
 
