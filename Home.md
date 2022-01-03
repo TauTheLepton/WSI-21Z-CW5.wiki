@@ -16,7 +16,7 @@ Poeksperymentować ze współczynnikiem uczenia oraz liczbą epok.
 
 # Eksperymenty
 
-Eksperymenty przeprowadziliśmy dla zbioru win czerwonych znajdującego się w pliku `winequality-red.csv` jak i zbioru danych *iris* z biblioteki *sklearn*.
+Eksperymenty przeprowadziliśmy dla zbioru win czerwonych znajdującego się w pliku `winequality-red.csv`, dla win białych znajdującego się w pliku `winequality-white.csv` jak i zbioru danych *iris* z biblioteki *sklearn*.
 
 Jakość modelu sprawdziliśmy podziałem na zbiór treningowy i testowy w proporcjach odpowiednio 60/40.
 
