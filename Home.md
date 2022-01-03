@@ -24,7 +24,9 @@ Eksperymenty przeprowadzaliśmy osobno na zbiorze wina czerwonego oraz białego.
 
 Sieć uczyliśmy na przestrzeni 1000 epok ze współczynnikiem uczenia równym 0.7
 
-Dla danych win czerwonych uzyskaliśmy skuteczność na poziomie ~31% i średni błąd na poziomie ~1.068, co oznacza że średnio sieć myliła się o 1 klasę.
+Dla win białych uzyskaliśmy skuteczność na poziomie ~43% i średni błąd na poziomie 0.513, co oznacza że średnio sieć myliła się o 0.5 klasy.
+
+Dla danych win czerwonych uzyskaliśmy skuteczność na poziomie ~31% i średni błąd na poziomie ~1.068
 
 Wykres błędu w kolejnych epokach został przedstawiony poniżej.
 
@@ -38,9 +40,8 @@ Wykres błędu w kolejnych epokach został przedstawiony poniżej.
 
 # Wnioski
 
-Sieć neuronowa działa całkiem dobrze, ale tylko w przypadku zbioru *iris*. W porównaniu do poprzedniego ćwiczenia (nr. 4) wyniki są niejednoznaczne. Ostatnio uzyskane wyniki to około 20% dla win białych i około 35% dla win czerwonych. Co oznacza że sieć neuronowa sprawdza się znacznie lepiej w przypadku badania win białych, ale trochę gorzej w przypadku badania win czerwonych w porównaniu do klasyfikatora Bayesa. Ponieważ wyniki dla zbioru danych *iris* były znacznie lepsze, prawdopodobnie działanie sieci mogło by poprawić zastosowanie innych funkcji aktywacji (np.ReLU) lub zastosowanie sieci wielowarstwowej.
+Sieć neuronowa działa całkiem dobrze, ale tylko w przypadku zbioru *iris*. W porównaniu do poprzedniego ćwiczenia (nr. 4) wyniki są niejednoznaczne. Ostatnio uzyskane wyniki to około 20% poprawnych predykcji dla win białych i około 35% dla win czerwonych. Co oznacza że sieć neuronowa sprawdza się znacznie lepiej w przypadku badania win białych, ale trochę gorzej w przypadku badania win czerwonych w porównaniu do klasyfikatora Bayesa. Ponieważ wyniki dla zbioru danych *iris* były zadowalające, podejrzewamy, że jest to spowodowane gorszym dopasowaniem danych do tego rodzaju algorytmu. 
+
+Prawdopodobnie działanie sieci mogło by poprawić zastosowanie innych funkcji aktywacji (np.ReLU) lub zastosowanie sieci wielowarstwowej.
 
 Warto zaznaczyć że skuteczność perceptronu jest wyższa niż losowa (~14% dla win i ~33% dla *iris*).
-Dla zbioru *iris* działa on bardzo dobrze, średni błąd jest bardzo mały.
-Dla zbioru win sieć działa już zdecydowanie gorzej, średni błąd przekroczył wartość 1.
-Podejrzewamy, że jest to spowodowane gorszym dopasowaniem danych do tego rodzaju algorytmu. 
